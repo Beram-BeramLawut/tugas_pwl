@@ -1,0 +1,23 @@
+<?php
+
+namespace App\Controllers;
+
+use App\Controllers\BaseController;
+use CodeIgniter\HTTP\ResponseInterface;
+
+class Login extends BaseController
+{
+    public function index()
+    {
+        $data = [
+            'title' => 'Login'
+        ];
+        return view('login_page', $data);
+    }
+
+    function auth ()
+    {
+        $email = $this->request->getPost('email');
+        
+    }
+}
